@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieRecommender", "MovieRecommender.csproj", "{5FCE7E5E-2DC8-4D7F-8301-2408B0852CC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5FCE7E5E-2DC8-4D7F-8301-2408B0852CC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5FCE7E5E-2DC8-4D7F-8301-2408B0852CC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5FCE7E5E-2DC8-4D7F-8301-2408B0852CC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5FCE7E5E-2DC8-4D7F-8301-2408B0852CC1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
